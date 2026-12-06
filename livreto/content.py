@@ -25,7 +25,7 @@ REGRAS DE COPY (herdadas de ~/workspace/seucondominio/livreto/CLAUDE.md):
     áudio ao vivo, reconhecimento facial.
 """
 
-WA = "https://wa.me/5562985673142"
+WA = "https://wa.me/556293043053"
 WA_TXT = "?text=Ol%C3%A1%21%20Vi%20o%20livreto%20da%20Seevia%20e%20quero%20conhecer."
 SITE = "https://seevia.com.br"
 
