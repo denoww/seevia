@@ -413,7 +413,7 @@ def build():
     desc = ("Livreto da Seevia: câmeras com IA que avisam só o que importa, gravação com linha "
             "do tempo de 24h, vizinhança compartilhada por opt-in (privada por padrão), alarme "
             "e pânico no mesmo app e instalação sem tocar na rede da casa.")
-    url = f"{C.SITE}/livreto"
+    url = f"{C.SITE}/livreto/"
     head = f'''<!doctype html>
 <html lang="pt-BR">
 <head>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seevia.com.br/sitemap.xml

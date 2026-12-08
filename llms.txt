@@ -1,0 +1,24 @@
+# Seevia
+
+> Câmeras com IA que avisam só o que importa.
+
+- Detecção por IA: pessoa, veículo, arma, fogo, alagamento, aglomeração.
+- Gravação por movimento na nuvem, com linha do tempo de 24h.
+- Vizinhança compartilhada por opt-in (privada por padrão).
+- Alarme e pânico no mesmo aplicativo.
+- Instalação sem tocar na rede da casa.
+
+## O que a Seevia não faz
+
+- Não tem app de iPhone: o aplicativo é Android.
+- Não envia notificação push; o aviso sai por WhatsApp e e-mail.
+- Não rastreia a rota de um carro.
+- Não é uma central humana 24 horas própria.
+- Não tem áudio.
+
+## Links
+
+- [Site](https://seevia.com.br/)
+- [Livreto](https://seevia.com.br/livreto/)
+- [Livreto em PDF](https://seevia.com.br/livreto.pdf)
+- Contato: contato@seevia.com.br
