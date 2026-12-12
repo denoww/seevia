@@ -174,13 +174,6 @@
     .btn-ghost { background: rgba(255,255,255,.04); color: var(--branco); border: 1px solid rgba(255,255,255,.14); }
     .btn-wa { background: var(--verde); color: #04210f; box-shadow: 0 10px 30px rgba(37,211,102,.35); }
 
-    .hero-trust { margin-top: 30px; display: flex; align-items: center; gap: 14px; color: var(--cinza-2); font-size: 13px; }
-    .avatars { display: flex; }
-    .avatars span {
-      width: 30px; height: 30px; border-radius: 50%; margin-left: -8px; border: 2px solid var(--escuro);
-      background: linear-gradient(135deg, var(--azul-claro), #6b2bd6); display: inline-block;
-    }
-    .stars { color: #ffc857; letter-spacing: 2px; }
 
     /* mockup câmera */
     .hero-cam {
@@ -220,22 +213,13 @@
     .float-card .v { font-size: 16px; font-weight: 800; color: #fff; margin-top: 2px; }
     @media (max-width: 540px) { .float-card { display: none; } }
 
-    /* ---------- LOGOS / INTEGRAÇÕES ---------- */
-    .logos { padding: 40px 0 10px; }
-    .logos p { text-align: center; color: var(--cinza-2); font-size: 12.5px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; }
-    .logos-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 30px; margin-top: 22px; }
-    .logos-row .org {
-      display: inline-flex; align-items: center; gap: 9px; color: #c3cde8; font-weight: 700; font-size: 15px;
-      opacity: .72; transition: opacity .2s; padding: 8px 14px; border: 1px solid var(--borda); border-radius: 10px;
-      background: rgba(255,255,255,.02);
-    }
-    .logos-row .org:hover { opacity: 1; }
-    .logos-row .org svg { width: 18px; height: 18px; }
-
     /* ---------- STATS ---------- */
     .stats { padding: 70px 0; }
     .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
     @media (max-width: 860px) { .stats-grid { grid-template-columns: repeat(2,1fr); } }
+    .stats-grid.tres { grid-template-columns: repeat(3, 1fr); }
+    .stats-grid.duas { grid-template-columns: repeat(2, 1fr); max-width: 720px; margin: 0 auto; }
+    @media (max-width: 600px) { .stats-grid.tres, .stats-grid.duas { grid-template-columns: 1fr; } }
     .stat {
       background: linear-gradient(160deg, var(--escuro-2), rgba(17,25,53,.4));
       border: 1px solid var(--borda); border-radius: 16px; padding: 26px 22px; text-align: center;
@@ -317,21 +301,6 @@
     .cov-card .ping::after { content: ""; position: absolute; inset: -8px; border-radius: 50%; border: 2px solid var(--azul-neon); animation: ping 2.4s ease-out infinite; }
     @keyframes ping { 0% { transform: scale(.4); opacity: .8; } 100% { transform: scale(2.4); opacity: 0; } }
 
-    /* ---------- DEPOIMENTOS ---------- */
-    .testi { padding: 80px 0; }
-    .testi-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
-    @media (max-width: 900px) { .testi-grid { grid-template-columns: 1fr; } }
-    .quote {
-      background: linear-gradient(165deg, var(--escuro-2), rgba(11,16,32,.45));
-      border: 1px solid var(--borda); border-radius: 18px; padding: 28px;
-    }
-    .quote .stars { color: #ffc857; letter-spacing: 2px; font-size: 14px; }
-    .quote p { font-size: 15px; line-height: 1.65; margin: 14px 0 20px; color: #dde4f6; }
-    .quote .who { display: flex; align-items: center; gap: 12px; }
-    .quote .who .av { width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, var(--azul-claro), #6b2bd6); }
-    .quote .who b { font-size: 14px; display: block; }
-    .quote .who small { font-size: 12.5px; color: var(--cinza); }
-
     /* ---------- FAQ ---------- */
     .faq { padding: 80px 0; }
     .faq-wrap { max-width: 760px; margin: 0 auto; }
@@ -378,10 +347,10 @@
     @media (max-width: 960px) {
       .hero { padding: 64px 0 48px; }
       .hero-grid { text-align: center; }
-      .hero .pill-live, .hero-cta, .hero-trust { justify-content: center; }
+      .hero .pill-live, .hero-cta { justify-content: center; }
       .hero p.sub { margin-left: auto; margin-right: auto; }
       .hero-cam { max-width: 540px; margin: 0 auto; width: 100%; }
-      .features, .steps, .products, .coverage, .testi, .faq, .stats { padding: 60px 0; }
+      .features, .steps, .products, .coverage, .faq, .stats { padding: 60px 0; }
       .cta-final { padding: 64px 0; }
       .sec-head { margin-bottom: 40px; }
     }
@@ -391,10 +360,9 @@
       .container { padding: 0 18px; }
       .hero h1 { font-size: clamp(30px, 8.5vw, 44px); }
       .stat { padding: 20px 14px; }
-      .feat, .step, .quote, .prod .body { padding: 22px; }
+      .feat, .step, .prod .body { padding: 22px; }
       .float-card { right: 8px; bottom: 64px; }
       .cta-box { padding: 44px 20px; }
-      .hero-trust { flex-direction: column; gap: 10px; }
     }
     @media (max-width: 380px) {
       .stats-grid { grid-template-columns: 1fr; }
@@ -431,7 +399,6 @@
         <a href="#como">Como funciona</a>
         <a href="#produtos">Produtos</a>
         <a href="#cobertura">Cobertura</a>
-        <a href="#depoimentos">Depoimentos</a>
         <a href="#faq">Dúvidas</a>
         <a href="/livreto">Livreto</a>
       </nav>
@@ -457,10 +424,6 @@
           </a>
           <a class="btn btn-ghost" href="#como">Ver como funciona</a>
         </div>
-        <div class="hero-trust">
-          <div class="avatars"><span></span><span></span><span></span><span></span></div>
-          <div><span class="stars">★★★★★</span> &nbsp;mais de <strong>320 condomínios</strong> protegidos</div>
-        </div>
       </div>
 
       <div class="hero-cam">
@@ -483,28 +446,12 @@
     </div>
   </section>
 
-  <!-- LOGOS -->
-  <section class="logos">
-    <div class="container">
-      <p>Integrada com órgãos de segurança e parceiros</p>
-      <div class="logos-row reveal">
-        <span class="org">🛡️ Polícia Militar</span>
-        <span class="org">🚔 Guarda Municipal</span>
-        <span class="org">📡 SAMU Conectado</span>
-        <span class="org">🏛️ Defesa Civil</span>
-        <span class="org">🔗 Detran Integrado</span>
-        <span class="org">🏢 ABComp</span>
-      </div>
-    </div>
-  </section>
-
   <!-- STATS -->
   <section class="stats">
-    <div class="container stats-grid">
+    <div class="container stats-grid tres">
       <div class="stat reveal"><div class="num" data-count="1200000000" data-suffix="">0</div><div class="lbl">placas lidas por ano pela rede Seevia</div></div>
       <div class="stat reveal"><div class="num" data-count="1" data-suffix="/min">0</div><div class="lbl">alerta de veículo suspeito enviado por minuto</div></div>
       <div class="stat reveal"><div class="num" data-count="5" data-suffix="x">0</div><div class="lbl">mais chances de resolução de ocorrências</div></div>
-      <div class="stat reveal"><div class="num" data-count="98" data-suffix="%">0</div><div class="lbl">de precisão da IA no reconhecimento de ameaças</div></div>
     </div>
   </section>
 
@@ -539,8 +486,8 @@
         </div>
         <div class="feat reveal">
           <div class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
-          <h3>Conectada às autoridades</h3>
-          <p>Rede integrada à Polícia Militar e Guarda Municipal. A ocorrência chega para quem pode agir, com prova em vídeo.</p>
+          <h3>A prova fica na nuvem</h3>
+          <p>O trecho gravado por movimento sobe sozinho para a nuvem. Se levarem o gravador, a prova já saiu de casa.</p>
         </div>
         <div class="feat reveal">
           <div class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
@@ -651,38 +598,9 @@
         <span class="tag">Resultados reais</span>
         <h2>Números que viram tranquilidade</h2>
       </div>
-      <div class="stats-grid">
-        <div class="stat reveal"><div class="num" data-count="320" data-suffix="+">0</div><div class="lbl">condomínios e bairros protegidos</div></div>
+      <div class="stats-grid duas">
         <div class="stat reveal"><div class="num" data-count="47000" data-suffix="+">0</div><div class="lbl">ocorrências analisadas pela IA</div></div>
         <div class="stat reveal"><div class="num" data-count="1300" data-suffix="+">0</div><div class="lbl">veículos recuperados pela rede</div></div>
-        <div class="stat reveal"><div class="num" data-count="89" data-suffix="%">0</div><div class="lbl">de redução em furtos nas áreas cobertas</div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- DEPOIMENTOS -->
-  <section class="testi" id="depoimentos">
-    <div class="container">
-      <div class="sec-head reveal">
-        <span class="tag">Quem usa, recomenda</span>
-        <h2>A segurança que mudou a rotina dos bairros</h2>
-      </div>
-      <div class="testi-grid">
-        <div class="quote reveal">
-          <div class="stars">★★★★★</div>
-          <p>"Em 3 meses os furtos de carro no nosso condomínio simplesmente acabaram. A central avisou a PM antes mesmo de a gente perceber o movimento estranho."</p>
-          <div class="who"><div class="av"></div><div><b>Marcos Tavares</b><small>Síndico · Res. Jardim das Acácias</small></div></div>
-        </div>
-        <div class="quote reveal">
-          <div class="stars">★★★★★</div>
-          <p>"O app é absurdo de fácil. Vejo todas as câmeras do celular e recebo alerta na hora. Parece tecnologia de filme, mas é real e funciona."</p>
-          <div class="who"><div class="av"></div><div><b>Patrícia Lemos</b><small>Moradora · Setor Bueno, Goiânia</small></div></div>
-        </div>
-        <div class="quote reveal">
-          <div class="stars">★★★★★</div>
-          <p>"A leitura de placas recuperou um carro roubado da nossa rua em menos de uma hora. A Seevia entregou o que nenhuma câmera comum entregava."</p>
-          <div class="who"><div class="av"></div><div><b>Eduardo Nunes</b><small>Presidente · Associação Vila Nova</small></div></div>
-        </div>
       </div>
     </div>
   </section>
@@ -753,7 +671,6 @@
         </div>
         <div class="ft-col">
           <h4>Empresa</h4>
-          <a href="#depoimentos">Depoimentos</a>
           <a href="#faq">Dúvidas</a>
           <a href="mailto:contato@seevia.com.br">Trabalhe conosco</a>
           <a href="mailto:imprensa@seevia.com.br">Imprensa</a>
